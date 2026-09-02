@@ -1,3 +1,8 @@
-2026/04/24-16:49:09.080 3578 Recovering log #313
-2026/04/24-16:49:09.083 3578 Delete type=0 #313
-2026/04/24-16:49:09.083 3578 Delete type=3 #311
+2026/08/27-12:24:45.483 41f0 Recovering log #436
+2026/08/27-12:24:45.484 41f0 Delete type=0 #436
+2026/08/27-12:24:45.484 41f0 Delete type=3 #435
+2026/08/27-12:25:42.500 3f18 Level-0 table #440: started
+2026/08/27-12:25:42.500 3f18 Level-0 table #440: 0 bytes OK
+2026/08/27-12:25:42.500 3f18 Delete type=0 #438
+2026/08/27-12:25:42.506 3f18 Manual compaction at level-0 from '!journal!LDNaO1SXifXaYXU0' @ 72057594037927935 : 1 .. '!journal.pages!LDNaO1SXifXaYXU0.p2OrrfFtCoG70MdE' @ 0 : 0; will stop at (end)
+2026/08/27-12:25:42.506 3f18 Manual compaction at level-1 from '!journal!LDNaO1SXifXaYXU0' @ 72057594037927935 : 1 .. '!journal.pages!LDNaO1SXifXaYXU0.p2OrrfFtCoG70MdE' @ 0 : 0; will stop at (end)
